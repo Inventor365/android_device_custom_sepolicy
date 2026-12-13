@@ -1,6 +1,9 @@
 # Stage the Play Integrity props that bionic serves to DroidGuard
 set_prop(system_server, pif_prop)
 
+# Let system_server set ro.boot.vbmeta.digest in AttestationUtils.initBootHash()
+set_prop(system_server, bootloader_prop)
+
 # Pocket judge
 allow system_server pocket_service:service_manager { add find };
 allow system_server pocket_judge_sysfs:dir search;
