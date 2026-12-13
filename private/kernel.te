@@ -1,0 +1,3 @@
+# Silence kdevtmpfs devtmpfs write attempts and kworker mnt_vendor_file probes
+dontaudit kernel device:dir write;
+dontaudit kernel mnt_vendor_file:dir search;
